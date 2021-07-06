@@ -1,12 +1,19 @@
-# Local & Target IP
+# SkyNet
+
+This is the first CTF I am doing after I completed the Beginners course on TryHackMe.com.
+Room URL : https://tryhackme.com/room/skynet
+
+I am a big fan of terminator (at least the early movies, i mean who isn't) so lets go! 
+
+## Local & Target IP
 ```
 	Local IP = 10.14.12.121
 	Target IP = 10.10.142.0
 ```	
-## Nmap Results
+### Nmap Results
 Initially not Responding to Ping nor nmap, reinitializing VPN fixes it.
 
-### Initial Scan : 
+Initial Scan : 
 	`nmap -A  10.10.175.141 -oN nmap_initial.txt -Pn -v`
 
 Results:
