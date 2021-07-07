@@ -1,7 +1,12 @@
 # SkyNet
 
+![Terminator](https://www.voxweb.nl/wp-content/uploads/2020/01/Terminator-1920x1080.jpg?x50765)
+
+
 This is the first CTF I am doing after I completed the Beginners course on TryHackMe.com.
 Room URL : https://tryhackme.com/room/skynet
+
+
 
 I am a big fan of terminator (at least the early movies, i mean who isn't) so lets go! 
 
