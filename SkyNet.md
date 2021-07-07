@@ -72,6 +72,7 @@ Host script results:
 
 The hint is to enumerate Samba; We can see from nmap alot of SMB services are running. Lets use enum4linux to get the initial Enumeration on the Smb share:
 	`enum4linux 10.10.142.0 | tee enum4linux.txt`
+[Enum4linux.txt ](https://github.com/Talonzor/tryhackme-writups/blob/main/skynet/enum4linux.txt)
 
 Find Anonymous access to SMB Share, lets see what's on there : 
 	`smbclient //10.10.142.0/anonymous ./`
