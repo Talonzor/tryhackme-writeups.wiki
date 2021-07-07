@@ -1,5 +1,8 @@
 # Game Zone | TryHackMe : https://tryhackme.com/room/gamezone
-Techniques: SQLMap, ssh tunneling, metasploit
+
+
+![Agent 47](http://www.impawards.com/2015/posters/hitman_agent_forty_seven.jpg)
+
 
 Description : Learn to hack into this machine. Understand how to use SQLMap, crack some passwords, reveal services using a reverse SSH tunnel and escalate your privileges to root!
 
