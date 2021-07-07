@@ -29,7 +29,7 @@ Since i saw Port 80 was open, see if we can find some interesting folders
 
 3. Run nmap Full Portscan
 While i am doing other things, scan all ports to see if something comes up.
-
+[https://github.com/Talonzor/tryhackme-writups/blob/main/gamezone/nmap_all_ports.txt](nmap -p-)
 ***
 
 ## Task 2 | Obtain access via SQLi 
@@ -99,7 +99,7 @@ I then ran sqlmap on this saved request with dbms=mysql:
 `sqlmap -r ./portal_search --dbms=mysql --dump`
 
 It neatly displays the found user details and other tables:
-
+[https://github.com/Talonzor/tryhackme-writups/blob/main/gamezone/sqlmap_output.txt](SQLmap Output)
 ````
 Database: db
 Table: users
@@ -127,7 +127,7 @@ Table: post
 
 ### Answer(s):
 **In the users table, what is the hashed password?**
-	_**In the users table, what is the hashed password?**_
+	_**ab5db915fc9cea6c78df88106c6500c57f2b52901ca6c0c6218f04122c3efd14**_
 **What was the username associated with the hashed password?**
 	_**agent47**_
 **What was the other table name?**
@@ -138,18 +138,17 @@ Table: post
 ## Task 4 | Cracking a password with JohnTheRipper 
 I copy-pasted the hash from SQLMap into a hash.txt file and ran:
 `john --format=raw-sha256 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt`
-This produces : **videogamer124** as a password.
-
+This produces : _**videogamer124**_ as a password.
 
 _A bit of a Detour_
 
-I attempted to ssh to the machine, but it seems it was not responding to my SSH, so i restarted the machine:
+I attempted to ssh to the machine, but it seems it was not responding to my SSH, so I restarted the machine but it still did not get past a specific stage.
 
 `ssh agent47@10.10.195.247`
 	
-This caused a timeout, or rather non-responsive SSH. I was confused so debugged the ssh connection.
+This caused a timeout, or rather non-responsive SSH. I was confused so debugged the ssh connection by adding -v and checking what its stuck on
 
-After i restarted the Machine it didnt work either so i debugged ssh by adding the -v flag.
+After I restarted the Machine it didn't work either so I debugged ssh by adding the -v flag.
 	it was stuck on 
 	`debug1: expecting SSH2_MSG_KEX_ECDH_REPLY`
 	After some googling i found this and applied it to both my tun0 and eth0 interface, after that it worked!
