@@ -127,6 +127,8 @@ Table: post
 **What was the other table name?**
 	_**post**_
 
+***
+
 ## Task 4 | Cracking a password with JohnTheRipper 
 I copy-pasted the hash from SQLMap into a hash.txt file and ran:
 `john --format=raw-sha256 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt`
@@ -185,11 +187,9 @@ When creating a tunnel from Remote machine to my machine I executed the followin
 This means http://localhost:10000 is now available on my own Machine, and we see a Webmin CMS Login page.
 
 ## Question : What is the name of the exposed CMS?
-### Answer
-_**Webmin**_
+### Answer : _**Webmin**_ 
 
 ## Question: What is the CMS version?
-
 We can investigate this by looking at the returned HTTP headers from a failed login attempt.
 
 ```
@@ -211,9 +211,11 @@ _**1.580**_
 
 The Hint for this question was: can you use some other credentials.
 
-On further inspection i was able to login with the ssh user/pass
+On further inspection I was able to login with the ssh user/pass
 `agent47 | videogamer124`
-and obtained access to the Webmin panel
+and obtained access to the Webmin panel.
+
+***
 
 
 ##  Task 6  | Privilege Escalation with Metasploit 
