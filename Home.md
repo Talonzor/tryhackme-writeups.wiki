@@ -2,3 +2,7 @@ I am trying to keep my Writeups catalogued and secured.
 
 06-07-2021 | [SkyNet | TryHackMe](https://github.com/Talonzor/tryhackme-writups/wiki/SkyNet) on TryHackMe: https://tryhackme.com/room/skynet
 [Notes and Files](https://github.com/Talonzor/tryhackme-writups/tree/main/skynet)
+Are you able to compromise this Terminator themed machine?
+
+07-07-2021 | [Game Zone](https://github.com/Talonzor/tryhackme-writups/wiki/GameZone-%7C-TryHackMe.com) on TryHackMe: https://tryhackme.com/room/gamezone
+This room will cover SQLi (exploiting this vulnerability manually and via SQLMap), cracking a users hashed password, using SSH tunnels to reveal a hidden service and using a metasploit payload to gain root privileges. 
