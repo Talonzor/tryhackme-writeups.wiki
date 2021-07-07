@@ -1,7 +1,10 @@
 # Game Zone | TryHackMe : https://tryhackme.com/room/gamezone
 Techniques: SQLMap, ssh tunneling, metasploit
+
 Description : Learn to hack into this machine. Understand how to use SQLMap, crack some passwords, reveal services using a reverse SSH tunnel and escalate your privileges to root!
+
 ***
+
 ## Task 1 |  Deploy the vulnerable machine 
 About starting the VM and checking if you can see the website.
 
